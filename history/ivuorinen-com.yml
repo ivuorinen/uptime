@@ -1,7 +1,7 @@
 url: https://ivuorinen.com
-status: up
-code: 200
-responseTime: 51611
-lastUpdated: 2026-12-06T02:28:35.930Z
+status: down
+code: 503
+responseTime: 326
+lastUpdated: 2026-12-06T03:01:26.521Z
 startTime: 2024-10-18T22:05:40.308Z
 generator: Upptime <https://github.com/upptime/upptime>
