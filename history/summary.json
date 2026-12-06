@@ -22,17 +22,17 @@
     "url": "https://ivuorinen.com",
     "icon": "https://icons.duckduckgo.com/ip3/ivuorinen.com.ico",
     "slug": "ivuorinen-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "98.41%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "98.69%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.70%",
     "time": 3001,
-    "timeDay": 16266,
-    "timeWeek": 11698,
-    "timeMonth": 5906,
-    "timeYear": 3407,
+    "timeDay": 15201,
+    "timeWeek": 11155,
+    "timeMonth": 5778,
+    "timeYear": 3400,
     "dailyMinutesDown": {
       "2026-01-31": 55,
       "2026-02-06": 20,
@@ -60,7 +60,7 @@
       "2026-09-14": 20,
       "2026-10-31": 296,
       "2026-12-05": 18,
-      "2026-12-06": 5
+      "2026-12-06": 1
     }
   },
   {
@@ -80,7 +80,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 91,
+      "2026-12-06": 107,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -464,7 +464,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 91,
+      "2026-12-06": 107,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
