@@ -22,17 +22,17 @@
     "url": "https://ivuorinen.com",
     "icon": "https://icons.duckduckgo.com/ip3/ivuorinen.com.ico",
     "slug": "ivuorinen-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "98.33%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "98.69%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.70%",
-    "time": 2899,
-    "timeDay": 14015,
-    "timeWeek": 9690,
-    "timeMonth": 4742,
-    "timeYear": 3287,
+    "time": 2898,
+    "timeDay": 12967,
+    "timeWeek": 9200,
+    "timeMonth": 4638,
+    "timeYear": 3281,
     "dailyMinutesDown": {
       "2026-01-31": 55,
       "2026-02-06": 20,
@@ -60,7 +60,7 @@
       "2026-09-14": 20,
       "2026-10-31": 296,
       "2026-12-05": 18,
-      "2026-12-06": 6
+      "2026-12-06": 1
     }
   },
   {
@@ -80,7 +80,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 79,
+      "2026-12-06": 87,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -453,7 +453,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/paimon.antiprocess.net.ico",
     "slug": "demons-paimon",
     "status": "down",
-    "uptime": "46.35%",
+    "uptime": "46.34%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -464,7 +464,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 79,
+      "2026-12-06": 87,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
