@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 148,
-    "timeDay": 320,
-    "timeWeek": 191,
-    "timeMonth": 147,
+    "timeDay": 112,
+    "timeWeek": 187,
+    "timeMonth": 148,
     "timeYear": 148,
     "dailyMinutesDown": {}
   },
@@ -28,10 +28,10 @@
     "uptimeWeek": "99.82%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.70%",
-    "time": 3179,
-    "timeDay": 923,
-    "timeWeek": 12948,
-    "timeMonth": 7294,
+    "time": 3180,
+    "timeDay": 774,
+    "timeWeek": 12950,
+    "timeMonth": 7291,
     "timeYear": 3594,
     "dailyMinutesDown": {
       "2026-01-31": 55,
@@ -68,18 +68,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/antiprocess.net.ico",
     "slug": "antiprocess-net",
     "status": "down",
-    "uptime": "31.20%",
+    "uptime": "31.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 491,
+    "time": 490,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 7,
+      "2026-12-10": 9,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -442,8 +443,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -452,7 +452,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/paimon.antiprocess.net.ico",
     "slug": "demons-paimon",
     "status": "down",
-    "uptime": "46.17%",
+    "uptime": "46.11%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -463,7 +463,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-09": 7,
+      "2026-12-10": 9,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -826,8 +827,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -841,11 +841,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
-    "time": 1013,
-    "timeDay": 1623,
-    "timeWeek": 1457,
-    "timeMonth": 1422,
-    "timeYear": 1155,
+    "time": 1015,
+    "timeDay": 1206,
+    "timeWeek": 1481,
+    "timeMonth": 1415,
+    "timeYear": 1156,
     "dailyMinutesDown": {
       "2026-01-15": 57,
       "2026-01-25": 19,
@@ -867,9 +867,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 746,
-    "timeDay": 700,
-    "timeWeek": 668,
-    "timeMonth": 686,
+    "timeDay": 500,
+    "timeWeek": 658,
+    "timeMonth": 682,
     "timeYear": 752,
     "dailyMinutesDown": {
       "2026-07-29": 24
@@ -887,10 +887,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 847,
-    "timeDay": 866,
-    "timeWeek": 819,
-    "timeMonth": 799,
-    "timeYear": 828,
+    "timeDay": 605,
+    "timeWeek": 822,
+    "timeMonth": 794,
+    "timeYear": 827,
     "dailyMinutesDown": {
       "2026-07-29": 19
     }
@@ -907,9 +907,9 @@
     "uptimeMonth": "99.88%",
     "uptimeYear": "99.93%",
     "time": 145,
-    "timeDay": 82,
-    "timeWeek": 102,
-    "timeMonth": 186,
+    "timeDay": 76,
+    "timeWeek": 103,
+    "timeMonth": 185,
     "timeYear": 147,
     "dailyMinutesDown": {
       "2025-12-15": 15,
